@@ -1032,3 +1032,92 @@
   outline:2px solid var(--gold);
   outline-offset:4px;
 }
+
+/* FIX: Mobile showroom introduction overflow */
+@media (max-width: 650px) {
+  .intro-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .intro-image,
+  .intro-copy {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .intro-image {
+    overflow: hidden;
+  }
+
+  .intro-image-backdrop,
+  .intro-image-main {
+    max-width: 100%;
+  }
+}
+
+/* FIX: Mobile visit section grid overflow */
+@media (max-width: 650px) {
+  .visit-band {
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+  }
+
+  .visit-band > *,
+  .visit-details,
+  .visit-details > div {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .visit-details span {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* MOBILE FIX: Intro typography and category cards */
+@media (max-width: 650px) {
+  .intro-copy {
+    min-width: 0;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .intro-copy h2 {
+    font-size: clamp(2.1rem, 10vw, 3.5rem) !important;
+    line-height: 1.05 !important;
+    overflow-wrap: anywhere;
+  }
+
+  .intro-copy p,
+  .intro-copy .eyebrow {
+    overflow-wrap: anywhere;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .category-card {
+    min-width: 0;
+  }
+
+  .category-card .card-content {
+    left: 10px;
+    right: 10px;
+    min-width: 0;
+  }
+
+  .category-card h3 {
+    font-size: clamp(17px, 6vw, 23px);
+    overflow-wrap: anywhere;
+  }
+
+  .category-card span {
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+  }
+}
