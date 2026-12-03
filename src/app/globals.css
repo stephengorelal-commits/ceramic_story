@@ -1121,3 +1121,56 @@
     overflow-wrap: anywhere;
   }
 }
+
+/* Brands pages: responsive layout */
+@media (max-width: 650px) {
+  .page-intro {
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+  }
+
+  .page-intro-copy {
+    min-width: 0;
+    padding: clamp(44px, 12vw, 75px) 6%;
+  }
+
+  .page-intro-copy h1 {
+    font-size: clamp(2.5rem, 11vw, 4.5rem);
+    line-height: .98;
+    overflow-wrap: anywhere;
+  }
+
+  .page-intro-copy > p:not(.eyebrow) {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .page-intro-image {
+    width: 100%;
+    min-width: 0;
+    min-height: clamp(260px, 75vw, 380px);
+  }
+
+  .brand-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brand-list a {
+    min-width: 0;
+    gap: 8px;
+    overflow-wrap: anywhere;
+    font-size: clamp(17px, 5vw, 22px);
+    padding: 18px 12px;
+  }
+
+  .brand-list a svg {
+    flex: 0 0 15px;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
