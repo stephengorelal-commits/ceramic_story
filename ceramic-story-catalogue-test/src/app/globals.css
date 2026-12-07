@@ -1469,50 +1469,46 @@
   .brand-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 650px) {
-  .brand-product-grid { grid-template-columns: 1fr; gap: 18px; }
-  .brand-product-image { height: 270px; }
-  .brand-product-copy { padding: 20px; }
-  .brand-product-copy > p:not(.eyebrow) { min-height: 0; }
-  .brand-collection-empty { padding: 25px; }
-}
+  .brand-product-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
 
-/* Brand page: verified image, logo and neutral fallback */
+  .brand-product-image {
+    height: auto;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #eee9e0;
+  }
 
-.page-intro-image.brand-intro-placeholder {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 40px;
-  background: #e5ded2;
-  overflow: hidden;
-}
+  .brand-product-image img {
+    object-fit: contain;
+    object-position: center;
+    transform: none !important;
+  }
 
-.brand-intro-logo {
-  position: relative;
-  width: min(65%, 360px);
-  height: 180px;
-}
+  .brand-product-copy {
+    padding: 20px;
+    overflow-wrap: anywhere;
+  }
 
-.brand-intro-logo img {
-  object-fit: contain;
-}
+  .brand-product-copy h3 {
+    font-size: clamp(24px, 7vw, 29px);
+    line-height: 1.2;
+  }
 
-.brand-intro-name {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 18px;
-  width: 100%;
-  padding: 30px;
-  text-align: center;
-}
+  .brand-product-copy > p:not(.eyebrow) {
+    min-height: 0;
+  }
 
-.brand-intro-name > span:last-child {
-  font-family: "Cormorant Garamond", serif;
-  font-size: clamp(2.8rem, 6vw, 5.5rem);
-  line-height: 1;
-  color: #242526;
+  .brand-product-copy .text-link {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .brand-collection-empty {
+    padding: 25px;
+  }
 }
 
 @media (max-width: 650px) {
