@@ -1,0 +1,181 @@
+.
+├── AGL
+│   ├── Brandhero.jpg
+│   ├── Ceramic-floor-tiles.jpg
+│   ├── Double-charge-tiles.jpg
+│   ├── GVT-collections.jpg
+│   ├── Outdoor-tiles.jpg
+│   ├── PVT-collections.jpg
+│   └── Wall-tiles.jpg
+├── Brizo
+│   ├── Accessories-specialty-fittings.jpg
+│   ├── Bath-collections.jpg
+│   ├── Brandhero.jpg
+│   ├── Designer-faucets.jpg
+│   ├── Kitchen-faucets.jpg
+│   ├── Litze-collection.jpg
+│   └── Shower-systems.jpg
+├── Carysil
+│   ├── Brandhero.jpg
+│   ├── CX-built-in-appliances.jpg
+│   ├── Coffee-wine-systems.jpg
+│   ├── Farmhouse-collection.jpg
+│   ├── Kitchen-faucets.jpg
+│   ├── Quartz-sinks.jpg
+│   └── Stainless-steel-sinks.jpg
+├── Delta
+│   ├── Bath-accessories.jpg
+│   ├── Bath-collections.jpg
+│   ├── Brandhero.jpg
+│   ├── Finishes-technology.jpg
+│   ├── Kitchen-faucets.jpg
+│   ├── Shower-systems.jpg
+│   └── Specialty-faucets.jpg
+├── Duravit
+│   ├── Bathroom-furniture.jpg
+│   ├── Bathtubs-wellness.jpg
+│   ├── Brandhero.jpg
+│   ├── Faucets-showering.jpg
+│   ├── Mirrors-accessories.jpg
+│   ├── Toilets-SensoWash.jpg
+│   └── Washbasins-ceramics.jpg
+├── Franke
+│   ├── Brandhero.jpg
+│   ├── Fragranite-Tectonite-sinks.jpg
+│   ├── Maris-collection.jpg
+│   ├── Mythos-collection.jpg
+│   ├── Smart-collection.jpg
+│   ├── Stainless-steel-sinks.jpg
+│   └── Taps-accessories.jpg
+├── GROHE
+│   ├── Brand-story.jpg
+│   ├── Brandhero.jpg
+│   ├── In-use.jpg
+│   ├── Inspiration.jpg
+│   ├── Installation.jpg
+│   ├── Product-detail.jpg
+│   └── Product-variety.jpg
+├── Geberit
+│   ├── Brand-story.jpg
+│   ├── Brandhero.jpg
+│   ├── In-use.jpg
+│   ├── Inspiration.jpg
+│   ├── Installation.jpg
+│   ├── Product-detail.jpg
+│   └── Product-variety.jpg
+├── Grohe
+│   └── heroimage.png
+├── Hansgrohe
+│   ├── Brandhero.jpg
+│   ├── Inspiration.jpg
+│   ├── Installation.jpg
+│   ├── Product-detail.jpg
+│   ├── Product-variety.jpg
+│   └── main-product.jpg
+├── Huliot
+│   ├── Brand-story.jpg
+│   ├── Brandhero.jpg
+│   ├── Inspiration.jpg
+│   ├── Installation.jpg
+│   ├── Main-systems.jpg
+│   ├── Product-detail.jpg
+│   └── Product-variety.jpg
+├── Jaquar
+│   ├── Brand-story.jpg
+│   ├── Brandhero.jpg
+│   ├── Inspiration.jpg
+│   ├── Installation.jpg
+│   ├── Product-detail.jpg
+│   ├── Product-variety.jpg
+│   └── Wellness.jpg
+├── Johnson
+│   ├── Brandhero.jpg
+│   ├── Ceramic-tiles.jpg
+│   ├── Elite-elevation.jpg
+│   ├── Endura-industrial.jpg
+│   ├── Marbonite-vitrified.jpg
+│   ├── Porselano-GVT.jpg
+│   └── Special-purpose-tiles.jpg
+├── Kajaria
+│   ├── Application.jpg
+│   ├── Benefits.jpg
+│   ├── Brand-story.jpg
+│   ├── Brandhero.jpg
+│   ├── Inspiration.jpg
+│   ├── Product-detail.jpg
+│   └── Product-variety.jpg
+├── Nexion
+│   ├── Brandhero.jpg
+│   ├── Essenze-Coniwood.jpg
+│   ├── Flow-Ombre.jpg
+│   ├── Marble-gallery.jpg
+│   ├── Riga-Planum.jpg
+│   ├── Terraelino-Terracotta.jpg
+│   └── Velata-Lithic.jpg
+├── Nirali
+│   ├── Brandhero.jpg
+│   ├── Clanzo-accessories-washbasins.jpg
+│   ├── Dsigno-Orbis.jpg
+│   ├── Expell-range.jpg
+│   ├── Magnus-Magnus-Elite.jpg
+│   ├── Quartz-Elite-Premium.jpg
+│   └── Silent-range.jpg
+├── Panasonic
+│   ├── 11-Series-lever-handle.jpg
+│   ├── Brandhero.jpg
+│   ├── Fingerprint-access.jpg
+│   ├── Mechanical-key-override.jpg
+│   ├── PIN-IC-card-access.jpg
+│   ├── R41-Series-push-pull.jpg
+│   └── Smart-entry-details.jpg
+├── RAK-Ceramics
+│   ├── Aaron-outdoor-collection.jpg
+│   ├── Brandhero.jpg
+│   ├── Ceramic-collection.jpg
+│   ├── Full-body-collection.jpg
+│   ├── Maximus-mega-slabs.jpg
+│   ├── SUT-super-utility-tiles.jpg
+│   └── Vitrified-collection.jpg
+├── ROCA
+│   ├── Brand-story.jpg
+│   ├── Brandhero.jpg
+│   ├── In-use.jpg
+│   ├── Inspiration.jpg
+│   ├── Installation.jpg
+│   ├── Product-detail.jpg
+│   └── Product-variety.jpg
+├── Saint-Gobain
+│   ├── Brandhero.jpg
+│   ├── Miralite-Revolution.jpg
+│   ├── SGG-Aspira-LED-mirrors.jpg
+│   ├── SGG-Diamant-high-definition-mirror.jpg
+│   ├── SGG-Mirasafe.jpg
+│   ├── Shower-cubicles.jpg
+│   └── Tinted-mirrors.jpg
+├── Somany
+│   ├── Brand-story.jpg
+│   ├── Brandhero.jpg
+│   ├── Display-collections.jpg
+│   ├── Floor-tiles.jpg
+│   ├── Tile-detail.jpg
+│   ├── Tile-variety.jpg
+│   └── Wall-tiles.jpg
+├── Yale-Locks
+│   ├── Brandhero.jpg
+│   ├── Cylinders-hardware.jpg
+│   ├── Digital-door-locks.jpg
+│   ├── Door-closers-padlocks.jpg
+│   ├── Lever-handles.jpg
+│   ├── Mortise-rim-locks.jpg
+│   └── Smart-door-locks.jpg
+├── brand-products1-structure.txt
+└── schell
+    ├── Brand-story.jpg
+    ├── Brandhero.jpg
+    ├── In-use.jpg
+    ├── Inspiration.jpg
+    ├── Installation.jpg
+    ├── Product-detail.jpg
+    └── Product-variety.jpg
+
+24 directories, 155 files

@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+
+# Generated files and local metadata
+*.Zone.Identifier
+*.backup
+*.tsbuildinfo
+*.nav-backup
+*.before-*
+
+# Windows metadata files
+*:Zone.Identifier
