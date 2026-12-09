@@ -2274,3 +2274,51 @@
     transition: none;
   }
 }
+
+/* Showroom hero: mobile-first image presentation */
+@media (max-width: 650px) {
+  .showroom-page-intro {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    background: #e9e3d9;
+    color: var(--ink);
+  }
+
+  .showroom-page-intro .page-intro-image {
+    position: relative;
+    order: 0;
+    inset: auto;
+    width: 100%;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 2 / 1;
+    background: #242526;
+  }
+
+  .showroom-page-intro .page-intro-image::after {
+    display: none;
+  }
+
+  .showroom-page-intro .page-intro-image img {
+    object-fit: contain !important;
+  }
+
+  .showroom-page-intro .page-intro-copy {
+    position: relative;
+    order: 1;
+    width: 100%;
+    padding: 42px 7% 48px;
+    color: var(--ink);
+  }
+
+  .showroom-page-intro .page-intro-copy h1 {
+    color: var(--ink);
+    font-size: clamp(2.8rem, 11vw, 4rem);
+    line-height: 1;
+  }
+
+  .showroom-page-intro .page-intro-copy > p:not(.eyebrow) {
+    color: #6d6963;
+  }
+}

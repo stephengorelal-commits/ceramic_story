@@ -26,7 +26,7 @@ const showroomImages = [
 export default function Showroom() {
   return (
     <>
-      <section className="page-intro">
+      <section className="page-intro showroom-page-intro">
         <div className="page-intro-copy">
           <p className="eyebrow">THE SHOWROOM</p>
           <h1>Come experience the details.</h1>
