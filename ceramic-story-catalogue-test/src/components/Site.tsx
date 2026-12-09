@@ -21,6 +21,8 @@ export function Header() {
     { label: "Products", href: "/products" },
     { label: "Showroom", href: "/showroom" },
     { label: "Inspiration", href: "/inspiration" },
+    { label: "Our Story", href: "/about" },
+    { label: "Contact", href: "/contact" },
   ];
 
   const isActive = (href: string) =>
@@ -34,9 +36,15 @@ export function Header() {
       </div>
 
       <div className="nav-wrap">
-        <Link href="/" className="wordmark" aria-label="Ceramic Story home">
-          <span>CERAMIC</span>
-          <span>STORY<span className="wordmark-dot">.</span></span>
+        <Link href="/" className="header-brand" aria-label="Ceramic Story home">
+          <Image
+            src="/images/Logo/logo.png"
+            alt="Ceramic Story"
+            width={2172}
+            height={724}
+            priority
+            className="header-brand-image"
+          />
         </Link>
 
         <nav className="desktop-nav" aria-label="Main navigation">
@@ -124,14 +132,25 @@ export function Header() {
               )}
             </div>
           ))}
-          <Link href="/about" onClick={() => setOpen(false)}>Our Story <ArrowUpRight size={16} /></Link>
-          <Link href="/contact" onClick={() => setOpen(false)}>Contact <ArrowUpRight size={16} /></Link>
+
         </nav>
       )}
     </header>
   );
 }
-export function Footer(){return <footer className="footer"><div className="footer-main"><div><Link href="/" className="wordmark footer-mark"><span>CERAMIC</span><span>STORY<span className="wordmark-dot">.</span></span></Link><p className="footer-tag">Where Every Space Finds Its Story.</p><p className="muted">Thoughtfully curated tiles, bathware, sanitaryware and home solutions in Baner, Pune.</p></div><div><p className="footer-label">EXPLORE</p><Link href="/about">Our story</Link><Link href="/brands">Brands</Link><Link href="/products">Products</Link><Link href="/showroom">Showroom</Link><Link href="/gallery">Gallery</Link><Link href="/inspiration">Inspiration</Link></div><div><p className="footer-label">VISIT & CONNECT</p><p>{site.address}</p><a href={`mailto:${site.email}`}>{site.email}</a>{site.contacts.map((c,i)=><a key={i} href={`tel:${c.phone}`} onClick={()=>trackEvent("phone_click",{contact:c.role})}>{c.display}</a>)}</div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} CERAMIC STORY. All rights reserved.</span><div><Link href="/privacy-policy">Privacy</Link><Link href="/terms-and-conditions">Terms</Link></div><span>DESIGNED AROUND MATERIAL & MEANING.</span></div></footer>}
+export function Footer(){return <footer className="footer"><div className="footer-main"><div><Link href="/" className="footer-brand" aria-label="Ceramic Story home">
+  <Image
+    src="/images/Logo/logo.png"
+    alt="Ceramic Story"
+    width={2172}
+    height={724}
+    className="footer-brand-image"
+  />
+</Link><p className="footer-tag">Where Every Space Finds Its Story.</p><p className="muted">Thoughtfully curated tiles, bathware, sanitaryware and home solutions in Baner, Pune.</p></div><div><p className="footer-label">EXPLORE</p><Link href="/about">Our story</Link><Link href="/brands">Brands</Link><Link href="/products">Products</Link><Link href="/showroom">Showroom</Link><Link href="/gallery">Gallery</Link><Link href="/inspiration">Inspiration</Link></div><div><p className="footer-label">VISIT & CONNECT</p><p>{site.address}</p><a href={`mailto:${site.email}`}>{site.email}</a>{site.contacts.map((c,i)=><a key={i} href={`tel:${c.phone}`} onClick={()=>trackEvent("phone_click",{contact:c.role})}>{c.display}</a>)}</div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} CERAMIC STORY. All rights reserved.</span><div><Link href="/privacy-policy">Privacy</Link><Link href="/terms-and-conditions">Terms</Link></div><span className="footer-signature">
+  <span className="footer-signature-label">WEBSITE DESIGN &amp; DEVELOPMENT</span>
+  <span className="footer-maker">Crafted by <strong>Stephen Gorelal</strong></span>
+  <a className="footer-maker-phone" href="tel:8888099145">8888099145</a>
+</span></div></footer>}
 export function FloatingActions() {
   const pathname = usePathname();
 

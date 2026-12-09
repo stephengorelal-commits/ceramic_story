@@ -45,7 +45,7 @@ export default function BrandLogoGallery() {
         {availableBrands.map((brand) => (
           <Link
             href={`/brands/${brand.slug}`}
-            className="brand-logo-card"
+            className={`brand-logo-card ${brand.slug === "roca" ? "brand-logo-card-roca" : ""}`}
             key={brand.slug}
             aria-label={`Explore ${brand.name}`}
           >

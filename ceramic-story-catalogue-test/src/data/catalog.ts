@@ -30,3 +30,15 @@ export const articles = [
  {title:"Designing a Modern Kitchen",slug:"modern-kitchen-design",category:"Inspiration",excerpt:"Plan a kitchen around workflow, durable surfaces and details that make everyday tasks easier.",body:["Map the main work zones and circulation before choosing finishes. The sink, preparation area and cooking zone should work together for the way the household uses the kitchen.","Choose surfaces and fittings with cleaning, durability and installation in mind. Confirm sink dimensions, cabinet requirements and tap compatibility early.","A consistent material palette can make a kitchen feel calm. Use contrast selectively to give key elements definition."]},
  {title:"Smart Door Locks for Contemporary Homes",slug:"smart-door-locks",category:"Home technology",excerpt:"Questions to ask when exploring digital door locks for a home or renovation.",body:["Start with door compatibility, lock dimensions and the existing hardware. Not every lock fits every door, so confirm the installation requirements for the exact model.","Understand the access methods, power requirements, emergency access process and maintenance instructions from the manufacturer.","Consider who will manage access and how temporary access should be handled. Have installation and after-sales support clarified before purchase."]}
 ];
+
+
+// Local editorial images matched to each article's subject.
+export const articleImages: Record<string, string> = {
+  "bathroom-tiles": "/images/Productsimages/Tiles/Marble-look-tiles.jpg",
+  "modern-bathroom-design": "/images/gallery/lifestyle/Azure-Duravit.webp",
+  "premium-bathroom-fittings": "/images/Productsimages/Faucets-Mixers/Designer-finishes.jpg",
+  "wash-basin-guide": "/images/Productsimages/Wash-Basins/Artistic-vessel-basins.jpg",
+  "tiles-and-fixtures": "/images/Productsimages/Tiles/Stone-effect-tiles.jpg",
+  "modern-kitchen-design": "/images/Productsimages/Kitchen-Sinks/Workstation-sinks.jpg",
+  "smart-door-locks": "/images/Productsimages/Digital-Locks/Smart-home-integration.jpg",
+};
