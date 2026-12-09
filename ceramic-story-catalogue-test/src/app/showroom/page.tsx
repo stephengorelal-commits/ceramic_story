@@ -38,7 +38,7 @@ export default function Showroom() {
 
         <div className="page-intro-image">
           <Image
-            src="/images/showroom/Hero Storefront.png"
+            src="/images/showroom/Exterior Showroom.png"
             alt="Ceramic Story showroom storefront"
             fill
             priority
