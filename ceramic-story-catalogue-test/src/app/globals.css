@@ -3299,3 +3299,145 @@
     line-height: 1.75;
   }
 }
+
+/* MOBILE NAVIGATION — FULL VIEWPORT MENU */
+@media (max-width: 800px) {
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .site-header .mobile-nav {
+    display: block;
+    position: fixed;
+    top: 96px;
+    left: 0;
+    right: 0;
+    bottom: calc(54px + env(safe-area-inset-bottom, 0px));
+    z-index: 105;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: 10px 5% 30px;
+    background: #012824 !important;
+    border-top: 1px solid rgba(244, 240, 232, .2);
+  }
+
+  .mobile-nav-item {
+    width: 100%;
+    border-bottom: 1px solid rgba(244, 240, 232, .55);
+  }
+
+  .mobile-nav-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 76px;
+  }
+
+  .site-header .mobile-nav-row > a {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    min-height: 76px;
+    padding: 12px 0;
+    border: 0;
+    color: #f4f0e8;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(27px, 7vw, 36px);
+    line-height: 1.1;
+  }
+
+  .site-header .mobile-nav-row > a.active {
+    color: #d5b47c;
+  }
+
+  .mobile-submenu-toggle {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    background: transparent;
+    color: #f4f0e8;
+  }
+
+  .mobile-product-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 18px;
+    padding: 0 0 18px 12px;
+  }
+
+  .site-header .mobile-product-links a {
+    padding: 12px 0;
+    border: 0;
+    color: #d8c9a9;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+  }
+
+  .mobile-call {
+    z-index: 110;
+    bottom: 0;
+    height: calc(54px + env(safe-area-inset-bottom, 0px));
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+@media (max-width: 650px) {
+  .site-header .mobile-nav {
+    top: 96px;
+    bottom: calc(54px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+
+/* MOBILE NAV FIX — SCROLLABLE DROPDOWN ATTACHED TO HEADER */
+@media (max-width: 800px) {
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    overflow: visible;
+  }
+
+  .site-header .mobile-nav {
+    display: block !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    bottom: auto;
+    width: 100%;
+    max-height: calc(100dvh - 162px - env(safe-area-inset-bottom, 0px));
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: 8px 5% 24px;
+    background: #012824 !important;
+    border-top: 1px solid rgba(244, 240, 232, .2);
+    box-shadow: 0 14px 24px rgba(0, 0, 0, .2);
+  }
+
+  .mobile-nav-item {
+    border-bottom: 1px solid rgba(244, 240, 232, .3);
+  }
+
+  .mobile-nav-row {
+    min-height: 64px;
+  }
+
+  .site-header .mobile-nav-row > a {
+    min-height: 64px;
+    font-size: clamp(23px, 6vw, 30px);
+  }
+
+  .mobile-call {
+    z-index: 110;
+    position: fixed;
+    bottom: 0;
+  }
+}
